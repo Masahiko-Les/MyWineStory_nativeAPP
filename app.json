@@ -26,7 +26,6 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router",
       [
         "expo-splash-screen",
         {
@@ -38,11 +37,20 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "expo-image-picker"
     ],
     "experiments": {
-      "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "firebaseApiKey": "YOUR_FIREBASE_API_KEY",
+      "firebaseAuthDomain": "YOUR_FIREBASE_AUTH_DOMAIN",
+      "firebaseProjectId": "YOUR_FIREBASE_PROJECT_ID",
+      "firebaseStorageBucket": "YOUR_FIREBASE_STORAGE_BUCKET",
+      "firebaseMessagingSenderId": "YOUR_FIREBASE_MESSAGING_SENDER_ID",
+      "firebaseAppId": "YOUR_FIREBASE_APP_ID",
+      "firebaseFunctionsRegion": "asia-northeast1"
     }
   }
 }
